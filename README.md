@@ -1,4 +1,4 @@
-# SQL_Music_Store_Analysis
+## SQL_Music_Store_Analysis
 
 This project explores a Music Store Database using SQL to uncover valuable insights about customers, tracks, genres, artists, and sales performance.
 
