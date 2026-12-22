@@ -2,7 +2,7 @@
 
 This project uses SQL to analyze a digital music store database, uncovering insights into customer purchasing behavior, revenue distribution, regional music preferences, and artist popularity.
 
-## Analytical Approach
+### Analytical Approach
 
 Conducted end-to-end SQL analysis across customer purchasing behavior, sales performance, geographical revenue distribution, and music catalog trends. Explored top-spending customers, revenue-generating cities, country-wise genre preferences, popular Rock artists, album and track statistics, and employee hierarchy using multi-table joins, aggregate functions, subqueries, CTEs, and window functions.
 
